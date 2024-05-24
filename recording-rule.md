@@ -1,3 +1,4 @@
+```
 groups: 
   - name: EKS nodes Alerts 
     rules:
@@ -464,3 +465,5 @@ groups:
       annotations:
         summary: application latency high (service {{ $labels.service_name }})
         description: The average response time for service {{ $labels.service_name }} over the last 2 minutes is more than 1 seconds.
+
+```
